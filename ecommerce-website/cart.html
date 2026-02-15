@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - TechStore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/cart.js" defer></script>
+</head>
+
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">TechStore</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <h1 class="text-center mb-2">Shopping Cart</h1>
+
+            <!-- Cart Items Table -->
+            <div class="cart-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Premium Wireless Headphones</td>
+                            <td>$299.99</td>
+                            <td>
+                                <input type="number" value="1" min="1" max="10"
+                                    style="width: 60px; padding: 0.5rem; border: 2px solid var(--border-color); border-radius: 5px;">
+                            </td>
+                            <td>$299.99</td>
+                            <td>
+                                <a href="#" class="btn"
+                                    style="background-color: var(--secondary-color); padding: 0.5rem 1rem;">Remove</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Smart Fitness Watch</td>
+                            <td>$199.99</td>
+                            <td>
+                                <input type="number" value="2" min="1" max="10"
+                                    style="width: 60px; padding: 0.5rem; border: 2px solid var(--border-color); border-radius: 5px;">
+                            </td>
+                            <td>$399.98</td>
+                            <td>
+                                <a href="#" class="btn"
+                                    style="background-color: var(--secondary-color); padding: 0.5rem 1rem;">Remove</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+                <h2>Order Summary</h2>
+                <div style="border-bottom: 2px solid var(--border-color); padding-bottom: 1rem; margin-bottom: 1rem;">
+                    <p style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span>Subtotal:</span>
+                        <span>$699.97</span>
+                    </p>
+                    <p style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span>Shipping:</span>
+                        <span>Free</span>
+                    </p>
+                    <p style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span>Tax (10%):</span>
+                        <span>$70.00</span>
+                    </p>
+                </div>
+                <p style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 1.3rem; font-weight: bold;">Total:</span>
+                    <span class="total">$769.97</span>
+                </p>
+                <a href="#" class="btn mt-2" style="width: 100%; text-align: center;">Proceed to Checkout</a>
+                <a href="products.html" class="btn mt-2"
+                    style="width: 100%; text-align: center; background-color: var(--primary-color); border-color: var(--primary-color);">Continue
+                    Shopping</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 TechStore. All rights reserved.</p>
+        <p>Follow us on <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a></p>
+    </footer>
+</body>
+
+</html>
